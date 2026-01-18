@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ponentes - Jornadas de Cocina Tradicional</title>
+    <link rel="stylesheet" href="./assets/styles/main.scss">
+    <script type="module" src="./assets/scripts/main.js"></script>
+</head>
+<body class="bg-brand-beige text-brand-dark font-sans">
+    <include src="views/header.html"></include>
+
+    <main class="container mx-auto px-4 py-14 max-w-[1320px]">
+        <div class="mb-14">
+            <h1 class="text-4xl md:text-6xl font-serif text-brand-primary text-center">Nuestros Chefs</h1>
+            <p class="text-center font-thin text-lg">Conoce a los maestros de la cocina que nos acompañarán.</p>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
+            <include src="views/chef-card.html" locals='{"src": "assets/images/chef1.jpg", "name": "Elena Sainz", "bio": "Vanguardia y tradición unidas en el plato. Especialista en productos del mar."}'></include>
+            <include src="views/chef-card.html" locals='{"src": "assets/images/chef2.jpg", "name": "Antonio López", "bio": "El equilibrio perfecto entre creatividad técnica y la memoria gustativa de la infancia."}'></include>
+            <include src="views/chef-card.html" locals='{"src": "assets/images/chef3.jpg", "name": "Jordi Torrot", "bio": "La esencia de la cocina catalana llevada a la máxima expresión artística."}'></include>
+            <include src="views/chef-card.html" locals='{"src": "assets/images/chef4.jpg", "name": "María Jesús Rodríguez", "bio": "Embajadora de los productos de nuestra localidad."}'></include>
+            <include src="views/chef-card.html" locals='{"src": "assets/images/chef5.jpg", "name": "Pedro V. Herrainz", "bio": "La pasión por los platos de caza."}'></include>
+        </div>
+     </main>
+
+    <include src="views/footer.html"></include>
+</body>
+</html>

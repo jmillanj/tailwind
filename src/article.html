@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El arte del fuego lento - Jornadas de Cocina Tradicional</title>
+    <link rel="stylesheet" href="./assets/styles/main.scss">
+    <script type="module" src="./assets/scripts/main.js"></script>
+</head> 
+<body class="bg-brand-beige text-brand-dark font-sans">
+    <include src="views/header.html"></include>
+
+    <main class="container mx-auto px-6 py-16 max-w-4xl">
+        <section class="text-center mb-16">
+            <include src="views/info-badge.html" locals='{"text": "Artículos"}'></include>
+            <h1 class="text-5xl md:text-6xl font-serif text-brand-primary font-bold leading-tight mb-4">El arte del fuego lento</h1>
+            <p class="text-gray-500 italic text-sm">
+                Por Juan M. Millán | <i class="fa-regular fa-calendar"></i> 02 Dic 2025 | <i class="fa-regular fa-clock"></i> 5 min de lectura
+            </p>
+        </section>
+
+        <section>
+            <p class="leading-relaxed mb-6 font-sans font-thin text-xl text-gray-500">
+                Vivimos en una época de inmediatez, donde la comida rápida y el microondas han desplazado a los guisos de tres horas. Sin embargo, recuperar el "chup-chup" no es solo una cuestión de sabor, sino de salud mental y nutricional.
+            </p>
+
+            <include src="views/article-section.html" 
+                locals='{"title": "La paciencia como ingrediente principal", 
+                "text1": "El secreto de la cocina tradicional no reside en especias exóticas ni en herramientas carísimas, sino en el control del tiempo. Cuando cocinamos a baja temperatura, permitimos que las fibras de la carne se relajen y que el colágeno se convierta en gelatina, otorgando esa textura melosa que se deshace en la boca.",
+                "text2": "Además, las verduras caramelizan sus propios azúcares lentamente, aportando una profundidad de sabor (la reacción de Maillard) que es imposible conseguir con un salteado rápido a fuego fuerte. Es un proceso químico que requiere calma."}'>
+            </include>
+        
+            <figure class="bg-white p-6 shadow-md border border-brand-primary/5 my-12">
+                <img src="assets/images/cazuela.jpg" alt="Cazuela tradicional" class="w-full rounded-3xl shadow-lg">
+                <figcaption class="text-center mt-4 text-brand-secondary italic font-serif">
+                Cazuela de barro tradicional: el mejor conductor para un calor uniforme.
+                </figcaption>
+            </figure>
+
+            <include src="views/article-section.html" 
+                locals='{"title": "Herramientas esenciales", 
+                "text1": "Para iniciarse en este mundo, no hace falta equipar la cocina desde cero. Sin embargo, hay ciertos elementos que marcan la diferencia entre un buen plato y uno excelente. Aquí tienes nuestra lista de imprescindibles:",
+                "text2": ""}'>
+            </include>
+
+            <div class="bg-white/50 border border-brand-primary/10 rounded-2xl p-5 space-y-4 my-10">
+                <include src="views/tool.html" locals='{"icon": "fa-fire-burner", "name": "Cazuela de barro o hierro fundido", "description": "Retienen el calor de manera excepcional y lo distribuyen suavemente."}'></include>
+                <include src="views/tool.html" locals='{"icon": "fa-spoon", "name": "Cuchara de madera", "description": "Vital para no alterar el sabor metálico ni dañar el fondo de los recipientes."}'></include>
+                <include src="views/tool.html" locals='{"icon": "fa-temperature-low", "name": "Difusor de calor", "description": "Si cocinas con gas, es una herramienta económica y vital para evitar puntos calientes que quemen el guiso."}'></include>
+                <include src="views/tool.html" locals='{"icon": "fa-jar", "name": "Caldo casero", "description": "La base líquida es el alma del guiso. Evita los cubitos industriales siempre que puedas."}'></include>
+            </div>
+
+            <div class="article-quote">
+                <p>"La cocina es un lenguaje mediante el cual se puede expresar armonía, felicidad, belleza, poesía, complejidad, magia, humor, provocación, cultura."</p>
+            </div>
+
+            <include src="views/article-section.html" 
+                locals='{"title": "El respeto por el producto", 
+                "text1": "De nada sirve tener la mejor técnica si el producto no acompaña. En nuestras jornadas haremos hincapié en el uso de productos de kilómetro cero. Apoyar a los agricultores locales no solo mejora la economía de la región, sino que garantiza que los ingredientes llegan a la olla en su punto óptimo de maduración.",
+                "text2": ""}'>
+            </include>
+            
+            <img src="assets/images/productos.jpg" alt="Verduras frescas" class="w-full rounded-3xl shadow-lg">
+           
+            <include src="views/article-section.html" 
+                locals='{"title": "Únete a nosotros", 
+                "text1": "Si este artículo te ha abierto el apetito, no dudes en inscribirte en los talleres prácticos que realizaremos este fin de semana. Aprenderás a dominar los tiempos, a escoger las mejores legumbres y a perderle el miedo a la olla express.",
+                "text2": ""}'>
+            </include>
+            
+            <div class="mt-12 pt-8 border-t border-gray-200">
+                <p class="text-sm text-gray-400">
+                    <strong>Etiquetas:</strong> <span class="text-brand-primary">#CocinaTradicional #Recetas</span>
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <include src="views/footer.html"></include>
+</body>
+</html>

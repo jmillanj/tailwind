@@ -1,0 +1,26 @@
+@use "variables" as *;
+@use "dependencies" as *;
+
+@layer components {
+
+    .chef-card {
+        @apply bg-white rounded-[2rem] shadow-sm overflow-hidden flex flex-col items-center text-center transition-transform duration-300 hover:-translate-y-2;
+    }
+
+    .info-badge {
+        @apply bg-brand-secondary text-white text-xs font-bold px-1 py-1 rounded-lg uppercase inline-block mb-2;
+    }
+
+    .article-quote {
+        @apply py-16 px-10 border-y-2 border-brand-primary my-8;
+
+        p {
+            @apply text-xl md:text-2xl font-sans italic text-brand-secondary leading-snug text-center;
+        }
+    }
+
+    .article-p {
+        @apply text-lg text-gray-700 leading-relaxed mb-6 font-sans;
+    }
+
+}
